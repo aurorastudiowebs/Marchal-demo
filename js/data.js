@@ -68,12 +68,12 @@ const MENUS = {
 };
 
 const GALLERY = [
-  { f: 'table-1600', w: 1200, h: 855, c: ['The dining room, laid for the evening', 'Salonul, pregătit pentru seară'] },
-  { f: 'film-sauce', w: 1280, h: 720, c: ['Sauce, spooned at the table', 'Sosul, turnat la masă'] },
+  { f: 'table-2000', w: 2000, h: 1426, c: ['The dining room, laid for the evening', 'Salonul, pregătit pentru seară'] },
+  { f: 'plate-lobster', w: 2000, h: 1333, c: ['Royal lobster', 'Homar regal'], paper: 1 },
   { f: 'plating-1600', w: 1067, h: 1600, c: ['The last touch before the pass', 'Ultimul detaliu înainte de servire'] },
   { f: 'dish-shell-1500', w: 1140, h: 1000, c: ['Scallop in its shell, winter 2026', 'Scoică în cochilie, iarna 2026'], paper: 1 },
   { f: 'bar-1600', w: 1200, h: 900, c: ['At the bar', 'La bar'] },
-  { f: 'film-carrot', w: 1280, h: 720, c: ['Carrot flower, petal by petal', 'Floarea de morcov, petală cu petală'] },
+  { f: 'plate-carrot', w: 2000, h: 1333, c: ['Carrot flower, petal by petal', 'Floarea de morcov, petală cu petală'], paper: 1 },
 ];
 
 /* Static page text lives in index.html (English). These are its Romanian versions. */
@@ -83,12 +83,12 @@ const RO = {
   reserve: 'Rezervă', reserveTable: 'Rezervă o masă',
   introL: 'Bucătărie nordică contemporană și rafinament francez atemporal, în salonul Hotelului d’Angleterre.',
   introR: 'O stea Michelin. Bucătar-șef executiv: Alexander Baert.', introLink: 'Vezi cele șase feluri ale serii',
-  heroLine: 'Un restaurant cu stea Michelin în Kongens Nytorv, Copenhaga', pause: 'Oprește filmul', motionOn: 'Pornește animațiile',
+  heroLine: 'Un restaurant cu stea Michelin în Kongens Nytorv, Copenhaga', pause: 'Oprește mișcarea', motionOn: 'Pornește animațiile',
   tastingH: 'Meniul degustare', tastingIntro: 'Șase feluri, în ordinea în care ajung la masă. Servite zilnic între 18:00 și 20:00, pentru întreaga masă.',
   tastingTotal: 'Șase feluri', pairing: 'Asociere cu vinuri, 6 pahare', pairingP: 'Asociere cu vinuri premium, 6 pahare', tastingCta: 'Rezervă meniul degustare',
   menuH: 'Meniul', menus: 'Meniuri', dinner: 'Cină', lunch: 'Prânz', breakfast: 'Mic dejun', veganOnly: 'Disponibil și vegan', currency: 'Monedă', leu: 'Leu moldovenesc (L)', dollar: 'Dolar american ($)', cats: 'Categoriile meniului',
   menuNote: 'Din meniurile restaurantului, decembrie 2026. Preparatele urmează sezonul. Pentru alergeni, întrebați restaurantul.',
-  tsH: 'Ultimul gest, în fața ta', tsP: 'Servirea la masă este o artă veche. Tigaia, căruciorul și cuțitul vin la tine, iar ultimul minut de gătit se petrece chiar la masa ta.',
+  tsH: 'Ultimul gest, în fața ta', tsP: 'Servirea la masă este o artă veche. Capacul de argint, căruciorul și cuțitul vin la tine, iar ultimul minut de gătit se petrece chiar la masa ta.',
   storyH: 'A început cu o căsătorie',
   storyP1: 'Jean Marchal era un servitor francez. Maria Coppy era fiica bucătarului regal. Îi unea dragostea pentru gătit și grija față de cei pentru care găteau.',
   storyP2: 'Restaurantul care le poartă numele s-a deschis în 2013. Bucătăria lucrează și azi așa cum poate ar fi lucrat ei: cu o mână în Franța și cu cealaltă în Nord.',
@@ -101,13 +101,13 @@ const RO = {
   about2: 'Meniurile, prețurile și programul provin de pe site-ul public al restaurantului, așa cum erau publicate în decembrie 2026, și se pot schimba.',
   about3: 'Formularul de rezervare este o demonstrație. Nimic din ce introduci nu părăsește browserul tău și nu se rezervă nicio masă.',
   about4: 'Numele Marchal, fotografiile și filmul aparțin proprietarilor lor.',
-  foot1: 'Concept independent de redesign realizat de', foot2: 'Acesta nu este site-ul oficial Marchal. Fotografiile și filmul aparțin Hotelului d’Angleterre.', official: 'Site-ul oficial Marchal', photo: 'Fotografie',
+  foot1: 'Concept independent de redesign realizat de', foot2: 'Acesta nu este site-ul oficial Marchal. Foto și film: d’Angleterre.', official: 'Site-ul oficial Marchal', photo: 'Fotografie',
   altTerrine: 'Terină subțire de foie gras cu alune de pădure și măcriș, cu pâine prăjită pe o a doua farfurie',
   altScallop: 'Scoică Saint-Jacques rumenită pe praz copt, ierburi și flori, văzută de sus',
   altTurbot: 'Calcan cu dungi de pătrunjel și sos negru de caviar, cu midii, pe o farfurie verde canelată',
   altCanette: 'Sos turnat peste piept de rață în crustă de mirodenii, alături de o pară poșată',
   altRis: 'Sos de cireșe turnat peste orez cu lapte și migdale, într-un bol alb',
-  altFlame: 'Flăcări ridicându-se dintr-o tigaie pe aragaz', altGallery: 'Un șir lung de mese la fereastră, cu fețe albe, sub felinare, la Marchal',
+  altHero: 'Salonul Marchal, cu mesele pregătite sub candelabre aprinse', altDomes: 'Capace de argint peste farfurii, pe o masă luminată de lumânări la Marchal', altGallery: 'Un șir lung de mese la fereastră, cu fețe albe, sub felinare, la Marchal',
   altChef: 'Bucătarul lângă o masă la fereastră, privind spre Kongens Nytorv', altSquare: 'Doi bicicliști traversând Kongens Nytorv prin fața fațadei albe a Hotelului d’Angleterre',
 };
 
@@ -118,7 +118,7 @@ const UI = {
     desc: 'Marchal, the Michelin-starred restaurant at Hotel d’Angleterre in Copenhagen: menus and prices, the dishes, the story and reservations. Independent redesign concept by AURORA STUDIO.',
     alone: 'As a single dish', add: 'Add to my evening', added: 'On my list', addX: n => `Add ${n} to my evening`, remX: n => `Remove ${n} from my evening`,
     see: 'See the dish', prev: 'Previous', next: 'Next', close: 'Close', vegan: 'Can be made vegan', noVegan: 'No dishes on this menu are marked as vegan. Ask the restaurant what the kitchen can do.',
-    tastingOnly: 'Served in the tasting menu', wishes: 'You would like to try', play: 'Play film', mOn: 'Turn animations on', mOff: 'Turn animations off', pause: 'Pause film',
+    tastingOnly: 'Served in the tasting menu', wishes: 'You would like to try', play: 'Play motion', mOn: 'Turn animations on', mOff: 'Turn animations off', pause: 'Pause motion',
     guests: 'Guests', guestN: n => n === 1 ? '1 guest' : `${n} guests`, more: 'For more than eight, please call', date: 'Date', time: 'Time', pickDate: 'Choose a date to see the times.', noTimes: 'No times left on this day. Please choose another.',
     lunch: 'Lunch', dinner: 'Dinner', prevM: 'Previous month', nextM: 'Next month', cont: 'Continue', back: 'Back', edit: 'Change', cancel: 'Remove this request',
     name: 'Name', email: 'Email', phone: 'Phone (optional)', notes: 'Anything we should know? (optional)', notesH: 'Allergies, an anniversary, a favourite table', send: 'Request this table',
@@ -136,7 +136,7 @@ const UI = {
     desc: 'Marchal, restaurantul cu stea Michelin din Hotel d’Angleterre, Copenhaga: meniuri și prețuri, preparate, poveste și rezervări. Concept independent de redesign realizat de AURORA STUDIO.',
     alone: 'Ca fel individual', add: 'Adaugă la seara mea', added: 'Pe lista mea', addX: n => `Adaugă ${n} la seara mea`, remX: n => `Elimină ${n} din seara mea`,
     see: 'Vezi preparatul', prev: 'Înapoi', next: 'Înainte', close: 'Închide', vegan: 'Disponibil și vegan', noVegan: 'Niciun preparat din acest meniu nu este marcat ca vegan. Întreabă restaurantul ce poate pregăti.',
-    tastingOnly: 'Servit în meniul degustare', wishes: 'Ai vrea să guști', play: 'Pornește filmul', mOn: 'Pornește animațiile', mOff: 'Oprește animațiile', pause: 'Oprește filmul',
+    tastingOnly: 'Servit în meniul degustare', wishes: 'Ai vrea să guști', play: 'Pornește mișcarea', mOn: 'Pornește animațiile', mOff: 'Oprește animațiile', pause: 'Oprește mișcarea',
     guests: 'Persoane', guestN: n => n === 1 ? 'O persoană' : `${n} persoane`, more: 'Pentru mai mult de opt, sună la', date: 'Data', time: 'Ora', pickDate: 'Alege o dată pentru a vedea orele.', noTimes: 'Nu mai sunt ore în această zi. Alege altă dată.',
     lunch: 'Prânz', dinner: 'Cină', prevM: 'Luna anterioară', nextM: 'Luna următoare', cont: 'Continuă', back: 'Înapoi', edit: 'Modifică', cancel: 'Șterge cererea',
     name: 'Nume', email: 'E-mail', phone: 'Telefon (opțional)', notes: 'Ceva ce ar trebui să știm? (opțional)', notesH: 'Alergii, o aniversare, o masă preferată', send: 'Cere această masă',

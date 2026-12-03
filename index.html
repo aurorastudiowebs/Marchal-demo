@@ -11,16 +11,17 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Marchal, Copenhagen | Redesign concept">
 <meta property="og:description" content="An independent redesign concept by AURORA STUDIO.">
-<meta property="og:image" content="assets/img/film-poster.webp">
+<meta property="og:image" content="assets/img/hero-1280.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2328372D'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23E9E2D3' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23E9E2D3'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/karla.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/film-poster.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="css/styles.css?v=12">
+<link rel="preload" as="image" fetchpriority="high" media="(min-aspect-ratio:1/1)" imagesrcset="assets/img/hero-1280.webp 1280w, assets/img/hero-1920.webp 1920w, assets/img/hero-2880.webp 2880w" imagesizes="max(106vw, 170vh)">
+<link rel="preload" as="image" fetchpriority="high" media="(max-aspect-ratio:1/1)" imagesrcset="assets/img/hero-tall-860.webp 860w, assets/img/hero-tall-1290.webp 1290w" imagesizes="max(106vw, 54vh)">
+<link rel="stylesheet" href="css/styles.css?v=14">
 <script>(r=>{let m;try{m=localStorage.getItem('marchal.motion')}catch{}r.toggle('still',m?m==='"off"':matchMedia('(prefers-reduced-motion: reduce)').matches)})(document.documentElement.classList)</script>
-<script src="js/data.js?v=6" defer></script>
+<script src="js/data.js?v=7" defer></script>
 <script src="js/table.js?v=8" defer></script>
-<script src="js/app.js?v=13" defer></script>
+<script src="js/app.js?v=16" defer></script>
 </head>
 <body>
 <a class="skip" href="#main" data-t="skip">Skip to content</a>
@@ -86,7 +87,11 @@
       </div>
     </div>
     <div class="film" id="film">
-      <video id="video" muted playsinline poster="assets/img/film-poster.webp" data-src="assets/video/marchal-film.mp4" aria-hidden="true" tabindex="-1"></video>
+      <picture>
+        <source media="(max-aspect-ratio:1/1)" srcset="assets/img/hero-tall-860.webp 860w, assets/img/hero-tall-1290.webp 1290w" sizes="max(106vw, 54vh)" width="1290" height="2552">
+        <img class="hero-img" src="assets/img/hero-1920.webp" srcset="assets/img/hero-1280.webp 1280w, assets/img/hero-1920.webp 1920w, assets/img/hero-2880.webp 2880w" sizes="max(106vw, 170vh)" width="2880" height="1800" fetchpriority="high" alt="The Marchal dining room, tables laid beneath lit chandeliers" data-ta="alt:altHero">
+      </picture>
+      <video id="video" muted playsinline data-src="assets/video/marchal-film.mp4" aria-hidden="true" tabindex="-1"></video>
       <div class="mark" aria-hidden="true"><span>Marchal</span></div>
       <div class="film-foot">
         <p data-t="heroLine">A Michelin-starred table on Kongens Nytorv, Copenhagen</p>
@@ -177,10 +182,10 @@
 
 <!-- TABLESIDE -->
 <section class="tableside" aria-labelledby="tsH">
-  <figure><img src="assets/img/film-flame.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Flames rising from a steel pan on the stove" data-ta="alt:altFlame"></figure>
+  <figure><img src="assets/img/domes-1900.webp" srcset="assets/img/domes-950.webp 950w, assets/img/domes-1900.webp 1900w" sizes="(max-width:800px) 100vw, 58vw" width="1900" height="2116" loading="lazy" decoding="async" alt="Silver domes over the plates on a candlelit table at Marchal" data-ta="alt:altDomes"></figure>
   <div class="tableside-t">
     <h2 id="tsH" data-t="tsH">Finished in front of you</h2>
-    <p data-t="tsP">Tableside service is an old craft. The pan, the trolley and the carving knife come to you, and the last minute of cooking happens at your table.</p>
+    <p data-t="tsP">Tableside service is an old craft. The silver dome, the trolley and the carving knife come to you, and the last minute of cooking happens at your table.</p>
     <ul id="tsList"></ul>
   </div>
 </section>
@@ -231,7 +236,7 @@
 
 <!-- VISIT -->
 <section class="visit" id="visit" aria-labelledby="visH">
-  <figure><img src="assets/img/square-1600.webp" srcset="assets/img/square-800.webp 800w, assets/img/square-1600.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Two cyclists crossing Kongens Nytorv in front of the white facade of Hotel d’Angleterre" data-ta="alt:altSquare"></figure>
+  <figure><img src="assets/img/square-1600.webp?v=2" srcset="assets/img/square-800.webp?v=2 800w, assets/img/square-1600.webp?v=2 1600w, assets/img/square-2560.webp 2560w" sizes="100vw" width="2560" height="1707" loading="lazy" decoding="async" alt="Two cyclists crossing Kongens Nytorv in front of the white facade of Hotel d’Angleterre" data-ta="alt:altSquare"></figure>
   <div class="wrap visit-grid">
     <div>
       <h2 id="visH">Kongens Nytorv 34</h2>
@@ -261,7 +266,7 @@
   <div class="wrap">
     <p class="foot-mark" aria-hidden="true">Marchal</p>
     <div class="foot-row">
-      <p><span data-t="foot1">Independent redesign concept by</span> <strong>AURORA STUDIO</strong>. <span data-t="foot2">This is not the official Marchal website. Photography and film belong to Hotel d’Angleterre.</span></p>
+      <p><span data-t="foot1">Independent redesign concept by</span> <strong>AURORA STUDIO</strong>. <span data-t="foot2">This is not the official Marchal website. Photos and film: d’Angleterre.</span></p>
       <p class="foot-links"><a href="https://www.dangleterre.com/en/food-and-drinks/marchal" target="_blank" rel="noopener" data-t="official">Official Marchal website</a><button class="link" type="button" data-about aria-haspopup="dialog" data-t="about">About this concept</button><button class="link" type="button" data-motion id="motionFoot"></button></p>
     </div>
   </div>

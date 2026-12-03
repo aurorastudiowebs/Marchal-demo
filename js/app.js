@@ -451,6 +451,8 @@
     if (top > -hero.offsetHeight) {
       stage.style.setProperty('--r', `${(R0 + (R1 - R0) * q).toFixed(1)}px`);
       stage.style.setProperty('--q', q.toFixed(4));
+      stage.style.setProperty('--k', clamp((q - .8) / .2).toFixed(4));   // hold full size until the plate is small enough to be filled
+      stage.style.setProperty('--v', clamp((inOut(clamp(p / .78)) - .9) / .08).toFixed(3));
       stage.style.setProperty('--s', clamp((p - .5) / .25).toFixed(3));
       stage.style.setProperty('--f', (1 - Math.max(clamp(p / .16), open)).toFixed(3));
     }
@@ -473,11 +475,12 @@
   video.addEventListener('timeupdate', () => { if (video.currentTime >= LOOP_END) { video.currentTime = 0; } });
   video.addEventListener('ended', () => { video.currentTime = 0; play(); });
   function syncPause() {
-    $('#pause').classList.toggle('paused', video.paused);
-    $('#pause').setAttribute('aria-label', video.paused ? t().play : t().pause);
+    stage.classList.toggle('rest', userPaused);
+    $('#pause').classList.toggle('paused', userPaused);
+    $('#pause').setAttribute('aria-label', userPaused ? t().play : t().pause);
   }
   ['play', 'pause'].forEach(n => video.addEventListener(n, syncPause));
-  $('#pause').addEventListener('click', () => { userPaused = !video.paused; if (userPaused) video.pause(); else play(); });
+  $('#pause').addEventListener('click', () => { userPaused = !userPaused; if (userPaused) video.pause(); else play(); syncPause(); });
   new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; if (onScreen && !userPaused) play(); else video.pause(); }).observe(hero);
 
   document.addEventListener('visibilitychange', () => { if (!document.hidden) play(); });
@@ -489,7 +492,7 @@
     MarchalTable.motion(off);
     intro = off ? 1 : 0; t0 = 0; userPaused = off;
     if (off) video.pause(); else { scrollTo({ top: 0, behavior: 'instant' }); play(); }
-    syncMotion(); measure(); ask();
+    syncPause(); syncMotion(); measure(); ask();
   }));
 
   applyLang();

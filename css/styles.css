@@ -96,8 +96,14 @@ dialog::backdrop{background:rgb(40 55 45/.72)}
 .stage{--r:150vmax;--q:0;--s:0;--f:1;--cy:47%;--lift:calc((1 - var(--q))*(28svh - 1vw));position:sticky;top:0;height:100svh;overflow:hidden}
 .film,.paper{position:absolute;inset:0;isolation:isolate}
 .film{background:var(--olive);color:var(--ivory);clip-path:circle(var(--r) at 50% var(--cy))}
-.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;background:url(../assets/img/film-poster.webp) 50% 40%/cover;transform:scale(calc(1.06 - var(--q)*var(--z,.34)));filter:saturate(.85) brightness(.74)}
-.film::before{content:"";position:absolute;inset:0;z-index:1;background:rgb(40 55 45/.24)}
+/* A sharp photograph fills the screen; the official film (720p) only appears once it is plate-sized. */
+.film :is(video,picture){position:absolute;inset:0;width:100%;height:100%;transform:scale(calc(1.06 - var(--k,0)*var(--z,.34)))}
+.film video{object-fit:cover;object-position:50% 40%;filter:saturate(.85) brightness(.74);opacity:var(--v,0)}
+.film picture{overflow:hidden}
+.hero-img{width:100%;height:100%;object-fit:cover;object-position:60% 60%;filter:brightness(.66) saturate(.96);animation:drift 26s ease-in-out infinite alternate}
+.rest .hero-img,.still .hero-img{animation-play-state:paused}
+@keyframes drift{to{transform:scale(1.06) translate(-1.1%,.5%)}}
+.film::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgb(40 55 45/.5),transparent 200px),linear-gradient(transparent calc(100% - 230px),rgb(40 55 45/.62)),rgb(40 55 45/.26)}
 .mark{position:absolute;inset:auto 0;top:var(--cy);z-index:2;text-align:center;font:400 23.6vw/1 var(--serif);font-variation-settings:"opsz" 70;letter-spacing:-.022em;text-transform:uppercase;transform:translateY(calc(-50% + var(--lift)));white-space:nowrap;pointer-events:none;margin:0}
 .mark span{display:inline-block}
 .rim{position:absolute;left:50%;top:var(--cy);width:calc(var(--r)*2 + 28px);aspect-ratio:1;border:1px solid var(--taupe);border-radius:50%;transform:translate(-50%,-50%);opacity:var(--s);pointer-events:none}
@@ -198,7 +204,7 @@ button.row-n:hover{text-decoration-color:var(--olive)}
 /* ---------- Tableside ---------- */
 .tableside{background:var(--olive);color:var(--ivory);display:grid;grid-template-columns:7fr 5fr;min-height:100svh}
 .tableside figure{position:relative;overflow:hidden}
-.tableside img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 50%}
+.tableside img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 72%}
 .tableside-t{padding:clamp(64px,8vw,130px) var(--g) clamp(64px,8vw,130px) clamp(28px,4.5vw,76px);align-self:center}
 .tableside h2{font-size:clamp(2.8rem,5.2vw,5.4rem)}
 .tableside-t>p{margin-top:28px;max-width:42ch;font-size:1.125rem}
