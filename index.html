@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marchal, Copenhagen | Redesign concept by AURORA STUDIO</title>
+<meta name="description" content="Marchal, the Michelin-starred restaurant at Hotel d'Angleterre in Copenhagen: menus and prices, the dishes, the story and reservations. Independent redesign concept by AURORA STUDIO.">
+<!-- Unofficial concept: kept out of search results so it never competes with the restaurant's own site. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#28372D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marchal, Copenhagen | Redesign concept">
+<meta property="og:description" content="An independent redesign concept by AURORA STUDIO.">
+<meta property="og:image" content="assets/img/film-poster.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2328372D'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23E9E2D3' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23E9E2D3'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/karla.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/film-poster.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/styles.css?v=12">
+<script>(r=>{let m;try{m=localStorage.getItem('marchal.motion')}catch{}r.toggle('still',m?m==='"off"':matchMedia('(prefers-reduced-motion: reduce)').matches)})(document.documentElement.classList)</script>
+<script src="js/data.js?v=6" defer></script>
+<script src="js/table.js?v=8" defer></script>
+<script src="js/app.js?v=13" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+
+<aside class="note" id="note" aria-label="About this concept" data-ta="aria-label:about"><p><span data-t="notice">Unofficial redesign concept — not affiliated with or endorsed by Marchal.</span> <button type="button" data-about aria-haspopup="dialog" data-t="about">About this concept</button></p></aside>
+
+<header class="bar" id="bar">
+  <button class="bar-burger" id="navOpen" type="button" aria-haspopup="dialog" aria-label="Open navigation" data-ta="aria-label:navOpen"><span></span><span></span></button>
+  <nav class="bar-nav" aria-label="Main" data-ta="aria-label:navMain">
+    <a href="#tasting" data-t="nTasting">Tasting menu</a>
+    <a href="#menu" data-t="nMenu">Menu</a>
+    <a href="#story" data-t="nStory">Story</a>
+    <a href="#gallery" data-t="nGallery">Gallery</a>
+    <a href="#visit" data-t="nVisit">Visit</a>
+  </nav>
+  <a class="bar-mark" href="#top" aria-label="Marchal, back to top" data-ta="aria-label:toTop">Marchal</a>
+  <div class="bar-end">
+    <div class="lang" role="group" aria-label="Language" data-ta="aria-label:language">
+      <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+      <button type="button" data-lang="ro" aria-pressed="false" aria-label="Română">RO</button>
+    </div>
+    <select class="cur" id="cur" aria-label="Currency" data-ta="aria-label:currency">
+      <option value="EUR">EUR €</option><option value="MDL">MDL L</option><option value="USD">USD $</option>
+    </select>
+    <a class="bar-reserve" href="#reserve"><span data-t="reserve">Reserve</span><span class="count" data-count hidden></span></a>
+  </div>
+</header>
+
+<dialog class="nav-panel" id="navPanel" aria-label="Navigation" data-ta="aria-label:navMain">
+  <button class="x" type="button" data-close aria-label="Close" data-ta="aria-label:close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <nav>
+    <a href="#tasting" data-t="nTasting">Tasting menu</a>
+    <a href="#menu" data-t="nMenu">Menu</a>
+    <a href="#story" data-t="nStory">Story</a>
+    <a href="#gallery" data-t="nGallery">Gallery</a>
+    <a href="#visit" data-t="nVisit">Visit</a>
+    <a href="#reserve" data-t="reserveTable">Reserve a table</a>
+  </nav>
+  <div class="prefs">
+  <div class="lang" role="group" aria-label="Currency" data-ta="aria-label:currency">
+    <button type="button" data-cur="EUR" aria-pressed="true">EUR €</button>
+    <button type="button" data-cur="MDL" aria-pressed="false">MDL L</button>
+    <button type="button" data-cur="USD" aria-pressed="false">USD $</button>
+  </div>
+  <div class="lang" role="group" aria-label="Language" data-ta="aria-label:language">
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="ro" aria-pressed="false">Română</button>
+  </div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<!-- HERO: the film closes into a plate -->
+<section class="hero" id="top">
+  <div class="stage" id="stage">
+    <div class="paper">
+      <h1 class="mark"><span>Marchal</span></h1>
+      <p class="paper-l" data-t="introL">Contemporary Nordic cooking and timeless French flair, served in the dining room of Hotel d’Angleterre.</p>
+      <div class="paper-r">
+        <p data-t="introR">One Michelin star. Executive Head Chef Alexander Baert.</p>
+        <a class="link" href="#tasting" data-t="introLink">See tonight’s six courses</a>
+      </div>
+    </div>
+    <div class="film" id="film">
+      <video id="video" muted playsinline poster="assets/img/film-poster.webp" data-src="assets/video/marchal-film.mp4" aria-hidden="true" tabindex="-1"></video>
+      <div class="mark" aria-hidden="true"><span>Marchal</span></div>
+      <div class="film-foot">
+        <p data-t="heroLine">A Michelin-starred table on Kongens Nytorv, Copenhagen</p>
+        <a class="btn btn-ivory" href="#reserve" data-t="reserveTable">Reserve a table</a>
+        <button class="btn btn-ghost motion-on" type="button" data-motion data-t="motionOn">Play animations</button>
+        <button class="pause" id="pause" type="button" aria-label="Pause film" data-ta="aria-label:pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M9 6v12M15 6v12"/><path class="i-play" d="M8 5.5v13l11-6.5z"/></svg></button>
+      </div>
+    </div>
+    <div class="rim" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- TASTING MENU: six courses, in the order they are served -->
+<section class="tasting" id="tasting" aria-labelledby="tastingH">
+  <header class="tasting-head wrap">
+    <h2 id="tastingH" data-t="tastingH">The tasting menu</h2>
+    <p data-t="tastingIntro">Six courses in the order they reach the table. Served daily between 18:00 and 20:00, for the entire table.</p>
+  </header>
+
+  <article class="course c-terrine">
+    <img class="plate" src="assets/img/dish-terrine-1500.webp" srcset="assets/img/dish-terrine-750.webp 500w, assets/img/dish-terrine-1500.webp 1000w" sizes="(max-width:800px) 88vw, 46vw" width="1000" height="1260" loading="lazy" decoding="async" alt="Slim terrine of foie gras topped with hazelnuts and sorrel, with toasts on a second plate" data-ta="alt:altTerrine">
+    <div class="course-t" data-dish="terrine"></div>
+  </article>
+
+  <article class="course c-mackerel">
+    <div class="course-t" data-dish="mackerel"></div>
+  </article>
+
+  <article class="course c-scallop">
+    <img class="plate turn" src="assets/img/dish-scallop-1500.webp" srcset="assets/img/dish-scallop-750.webp 500w, assets/img/dish-scallop-1500.webp 1000w" sizes="(max-width:800px) 110vw, 62vw" width="1000" height="1001" loading="lazy" decoding="async" alt="Seared scallop on charred leeks, herbs and flowers, seen from above" data-ta="alt:altScallop">
+    <div class="course-t" data-dish="scallop"></div>
+  </article>
+
+  <article class="course c-turbot">
+    <img class="plate" src="assets/img/dish-turbot-1500.webp" srcset="assets/img/dish-turbot-750.webp 800w, assets/img/dish-turbot-1500.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Turbot striped with parsley and black caviar sauce, with mussels on a fluted green plate" data-ta="alt:altTurbot">
+    <div class="course-t" data-dish="turbot"></div>
+  </article>
+
+  <article class="course c-canette">
+    <img class="plate" src="assets/img/dish-canette-1500.webp" srcset="assets/img/dish-canette-750.webp 750w, assets/img/dish-canette-1500.webp 1500w" sizes="(max-width:800px) 120vw, 78vw" width="1500" height="999" loading="lazy" decoding="async" alt="Sauce spooned over spice-crusted duck breast, with a poached pear alongside" data-ta="alt:altCanette">
+    <div class="course-t" data-dish="canette"></div>
+  </article>
+
+  <article class="course c-ris">
+    <img class="plate" src="assets/img/dish-risalamande-1500.webp" srcset="assets/img/dish-risalamande-750.webp 500w, assets/img/dish-risalamande-1500.webp 1000w" sizes="(max-width:800px) 100vw, 52vw" width="1000" height="1200" loading="lazy" decoding="async" alt="Cherry sauce poured over almond rice pudding in a white bowl" data-ta="alt:altRis">
+    <div class="course-t" data-dish="ris"></div>
+  </article>
+
+  <div class="tasting-foot wrap">
+    <p class="total"><span data-t="tastingTotal">Six courses</span> <span data-eur="267"></span></p>
+    <dl>
+      <div><dt data-t="pairing">Wine pairing, 6 glasses</dt><dd data-eur="193"></dd></div>
+      <div><dt data-t="pairingP">Premium wine pairing, 6 glasses</dt><dd data-eur="301"></dd></div>
+    </dl>
+    <a class="btn" href="#reserve" data-reserve-tasting data-t="tastingCta">Reserve the tasting menu</a>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu" aria-labelledby="menuH">
+  <div class="wrap">
+    <div class="menu-top">
+      <h2 id="menuH" data-t="menuH">The menu</h2>
+      <div class="menu-tabs" role="tablist" aria-label="Menus" data-ta="aria-label:menus">
+        <button role="tab" type="button" id="tab-dinner" aria-controls="menuBody" data-menu="dinner" data-t="dinner">Dinner</button>
+        <button role="tab" type="button" id="tab-lunch" aria-controls="menuBody" data-menu="lunch" data-t="lunch">Lunch</button>
+        <button role="tab" type="button" id="tab-breakfast" aria-controls="menuBody" data-menu="breakfast" data-t="breakfast">Breakfast</button>
+      </div>
+      <div class="menu-tools">
+        <label class="check"><input type="checkbox" id="vegan"><span data-t="veganOnly">Can be made vegan</span></label>
+        <div class="seg" role="group" aria-label="Currency" data-ta="aria-label:currency">
+          <button type="button" data-cur="EUR" aria-pressed="true" aria-label="Euro (€)">EUR</button>
+          <button type="button" data-cur="MDL" aria-pressed="false" aria-label="Moldovan leu (L)" data-ta="aria-label:leu">MDL</button>
+          <button type="button" data-cur="USD" aria-pressed="false" aria-label="US dollar ($)" data-ta="aria-label:dollar">USD</button>
+        </div>
+      </div>
+    </div>
+    <div class="menu-grid">
+      <nav class="menu-cats" id="menuCats" aria-label="Menu categories" data-ta="aria-label:cats"></nav>
+      <div class="menu-body" id="menuBody" role="tabpanel" tabindex="-1"></div>
+    </div>
+    <p class="menu-note" data-t="menuNote">From the restaurant’s menus of December 2026. Dishes follow the season. Please ask the restaurant about allergens.</p>
+    <p class="menu-note rate" id="rate"><span></span> <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener"></a></p>
+    <noscript><p>The menus need JavaScript. You can read them on <a href="https://www.dangleterre.com/en/food-and-drinks/marchal">dangleterre.com</a>.</p></noscript>
+  </div>
+  <div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+</section>
+
+<!-- TABLESIDE -->
+<section class="tableside" aria-labelledby="tsH">
+  <figure><img src="assets/img/film-flame.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Flames rising from a steel pan on the stove" data-ta="alt:altFlame"></figure>
+  <div class="tableside-t">
+    <h2 id="tsH" data-t="tsH">Finished in front of you</h2>
+    <p data-t="tsP">Tableside service is an old craft. The pan, the trolley and the carving knife come to you, and the last minute of cooking happens at your table.</p>
+    <ul id="tsList"></ul>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story" aria-labelledby="storyH">
+  <figure class="story-a"><img src="assets/img/gallery-1600.webp?v=2" srcset="assets/img/gallery-800.webp?v=2 800w, assets/img/gallery-1600.webp?v=2 1200w" sizes="(max-width:800px) 86vw, 42vw" width="1200" height="1600" loading="lazy" decoding="async" alt="A long row of white-clothed window tables under lanterns at Marchal" data-ta="alt:altGallery"></figure>
+  <div class="story-t">
+    <h2 id="storyH" data-t="storyH">It began with a marriage</h2>
+    <p class="lead" data-t="storyP1">Jean Marchal was a French servant. Maria Coppy was the royal chef’s daughter. They shared a love of cooking, and of looking after the people they cooked for.</p>
+    <p data-t="storyP2">The restaurant that carries their name opened in 2013. Its kitchen still works the way they might have: one hand in France, the other in the North.</p>
+  </div>
+  <div class="chef-t">
+    <h3>Alexander Baert</h3>
+    <p class="role" data-t="chefRole">Executive Head Chef</p>
+    <p data-t="chefP">He trained alongside some of Europe’s most respected chefs, and takes the classics seriously enough to change them. Timeless French dishes, reworked with a modern hand.</p>
+  </div>
+  <figure class="story-b"><img src="assets/img/chef-1600.webp?v=2" srcset="assets/img/chef-800.webp?v=2 800w, assets/img/chef-1600.webp?v=2 1600w" sizes="(max-width:800px) 100vw, 62vw" width="1600" height="1067" loading="lazy" decoding="async" alt="The chef at a window table in the dining room, looking out over Kongens Nytorv" data-ta="alt:altChef"></figure>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery" aria-labelledby="galH">
+  <h2 id="galH" class="wrap" data-t="galH">In the room</h2>
+  <div class="fan" id="fan"></div>
+</section>
+
+<!-- RESERVE -->
+<section class="reserve" id="reserve" aria-labelledby="resH">
+  <div class="wrap reserve-grid">
+    <div class="reserve-l">
+      <h2 id="resH" data-t="reserveTable">Reserve a table</h2>
+      <p class="sentence" id="sentence" aria-live="polite"></p>
+    </div>
+    <div class="table-w">
+      <div class="table-s" id="tableS"><canvas id="table" aria-hidden="true"></canvas></div>
+      <div class="table-c">
+        <button class="btn btn-ghost" type="button" id="serve"></button>
+        <p id="served" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="reserve-r" id="booking"></div>
+    <div class="reserve-x">
+      <div class="wishes" id="wishes"></div>
+      <p class="reserve-note"><span data-t="conceptNote">This is a design concept, so nothing is sent to the restaurant. To book a real table, use</span> <a href="https://www.sevenrooms.com/explore/marchal/reservations/create/search" target="_blank" rel="noopener" data-t="conceptLink">Marchal’s official booking page</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit" aria-labelledby="visH">
+  <figure><img src="assets/img/square-1600.webp" srcset="assets/img/square-800.webp 800w, assets/img/square-1600.webp 1600w" sizes="100vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Two cyclists crossing Kongens Nytorv in front of the white facade of Hotel d’Angleterre" data-ta="alt:altSquare"></figure>
+  <div class="wrap visit-grid">
+    <div>
+      <h2 id="visH">Kongens Nytorv 34</h2>
+      <p class="lead" data-t="visP">On the ground floor of Hotel d’Angleterre, 1050 Copenhagen.</p>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Marchal%2C+Kongens+Nytorv+34%2C+1050+Copenhagen" target="_blank" rel="noopener" data-t="directions">Get directions</a>
+    </div>
+    <div>
+      <h3 data-t="hours">Opening hours</h3>
+      <p class="status" id="status"></p>
+      <table class="hours">
+        <tbody>
+          <tr><th scope="row" data-t="breakfast">Breakfast</th><td><span data-t="monFri">Monday to Friday</span> <b>07:00–10:30</b><br><span data-t="satSun">Saturday and Sunday</span> <b>07:00–11:00</b></td></tr>
+          <tr><th scope="row" data-t="lunch">Lunch</th><td><span data-t="monSat">Monday to Saturday</span> <b>12:00–15:00</b></td></tr>
+          <tr><th scope="row" data-t="dinner">Dinner</th><td><span data-t="everyDay">Every day</span> <b>18:00–24:00</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h3 data-t="contact">Contact</h3>
+      <p class="contact"><a href="tel:+4533120094">+45 33 12 00 94</a><a href="mailto:marchal@dangleterre.com">marchal@dangleterre.com</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot-mark" aria-hidden="true">Marchal</p>
+    <div class="foot-row">
+      <p><span data-t="foot1">Independent redesign concept by</span> <strong>AURORA STUDIO</strong>. <span data-t="foot2">This is not the official Marchal website. Photography and film belong to Hotel d’Angleterre.</span></p>
+      <p class="foot-links"><a href="https://www.dangleterre.com/en/food-and-drinks/marchal" target="_blank" rel="noopener" data-t="official">Official Marchal website</a><button class="link" type="button" data-about aria-haspopup="dialog" data-t="about">About this concept</button><button class="link" type="button" data-motion id="motionFoot"></button></p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="about" id="about" aria-labelledby="aboutH">
+  <button class="x" type="button" data-close aria-label="Close" data-ta="aria-label:close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <h2 id="aboutH" tabindex="-1" data-t="about">About this concept</h2>
+  <p class="lead" data-t="about1">AURORA STUDIO designed this site on its own initiative to show how Marchal could look online. Marchal and Hotel d’Angleterre did not commission, review or approve it.</p>
+  <p data-t="about2">Menus, prices and opening hours come from the restaurant’s public website, as published in December 2026, and may have changed.</p>
+  <p data-t="about3">The reservation form is a demonstration. Nothing you enter leaves your browser, and no table is booked.</p>
+  <p data-t="about4">The Marchal name, photography and film belong to their owners.</p>
+  <a class="btn" href="https://www.dangleterre.com/en/food-and-drinks/marchal" target="_blank" rel="noopener" data-t="official">Official Marchal website</a>
+</dialog>
+<dialog class="dish" id="dish" aria-labelledby="dishH"></dialog>
+<dialog class="light" id="light" aria-label="Photo" data-ta="aria-label:photo"></dialog>
+<p class="sr" id="live" aria-live="polite"></p>
+</body>
+</html>
